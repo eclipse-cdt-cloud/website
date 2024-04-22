@@ -3,7 +3,7 @@ title = "Memory Inspector"
 weight = 20
 
 [asset]
-  icon = "fas magnifying-glass"
+  icon = "fas fa-search"
   url = "https://github.com/eclipse-cdt-cloud/vscode-memory-inspector"
 +++
 
