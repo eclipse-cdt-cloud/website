@@ -101,7 +101,7 @@ lastmod = ["lastmod", ":git", "date"]
   weight = 5
 
 [[menu.copyright_footer]]
-  url = "https://www.eclipse.org/legal/privacy.php"
+  url = "https://www.eclipse.org/legal/privacy/"
   name = "Privacy Policy"
   weight = 10
 
